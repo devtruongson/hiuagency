@@ -1,0 +1,20 @@
+{
+    "header": {
+        "home": "home",
+        "service": "service",
+        "process": "process",
+        "faq": "faq",
+        "partners": "partners",
+        "events": "events",
+        "contact": "contact"
+    },
+    "hero_section": {
+        "label": "Rental Facebook AD Accounts Services",
+        "sub_label": "Hiu Hiu Agency specializes in providing a premium advertising format on Facebook.",
+        "discover_more": "discover more"
+    },
+    "comparison_section": {
+        "label": "Comparison Between Agency Accounts and Regular Accounts",
+        ""
+    }
+}
